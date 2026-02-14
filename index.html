@@ -1,0 +1,278 @@
+<html lang="ja"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WASOMI LP</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      /* background: #f5f0eb; */
+      display: flex;
+      justify-content: center;
+    }
+
+    .lp-container {
+      max-width: 750px;
+      width: 100%;
+      line-height: 0;
+      font-size: 0;
+    }
+
+    .lp-container img.section-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* オーバーレイ要素を重ねるための相対位置指定 */
+    .section-with-overlay {
+      position: relative;
+    }
+
+    /* 動画プレースホルダー */
+    .video-placeholder {
+      position: absolute;
+      left: 0.9333%;
+      top: 89.8274%;
+      width: 98%;
+      z-index: 10;
+      line-height: normal;
+    }
+
+    .video-placeholder-inner {
+      position: relative;
+      width: 100%;
+      padding-bottom: 54.4218%;
+      background: #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-placeholder-text {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #888;
+      font-size: 14px;
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      text-align: center;
+      gap: 8px;
+    }
+
+    .video-placeholder-text .icon {
+      font-size: 36px;
+      opacity: 0.5;
+    }
+
+    .video-placeholder-text .label {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .video-placeholder-text .note {
+      font-size: 11px;
+      color: #aaa;
+    }
+
+    /* YouTube iframe埋め込み用（動画リンク差し替え時に使用） */
+    .video-placeholder-inner iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* CTA を重ねるための相対位置指定 */
+    .section-with-cta {
+      position: relative;
+    }
+
+    /* CTA ボタン（共通） */
+    .cta-wrapper {
+      position: absolute;
+      z-index: 10;
+      line-height: normal;
+    }
+
+    /* セクション05: Zoom説明会 */
+    .cta-wrapper.cta-zoom {
+      left: 5.6%;
+      top: 82.3435%;
+      width: 88.1333%;
+    }
+
+    /* セクション07: カラーバリエーション */
+    .cta-wrapper.cta-color {
+      left: 6%;
+      top: 29.2998%;
+      width: 88.1333%;
+    }
+
+    /* セクション08: Last */
+    .cta-wrapper.cta-last {
+      left: 5.6%;
+      top: 77.1795%;
+      width: 88.1333%;
+    }
+
+    .cta-wrapper a {
+      display: block;
+      position: relative;
+      overflow: hidden;
+      border-radius: 60px;
+      animation: ctaPulse 2s ease-in-out infinite;
+    }
+
+    .cta-wrapper a:hover {
+      filter: brightness(1.1);
+    }
+
+    .cta-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* パルスアニメーション */
+    @keyframes ctaPulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.06);
+      }
+    }
+
+    /* 光の反射エフェクト */
+    .cta-wrapper a::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0) 20%,
+        rgba(255, 255, 255, 0.4) 50%,
+        rgba(255, 255, 255, 0) 80%,
+        transparent
+      );
+      animation: ctaShine 3s ease-in-out infinite;
+      pointer-events: none;
+      border-radius: 60px;
+    }
+
+    @keyframes ctaShine {
+      0%, 70%, 100% {
+        left: -100%;
+      }
+      40%, 60% {
+        left: 150%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="lp-container">
+    <!-- セクション 01: FV -->
+    <img class="section-img" src="wasomiLP_01_FV.jpg" alt="WASOMI ファーストビュー">
+
+    <!-- セクション 02: Problem + 動画 -->
+    <div class="section-with-overlay">
+      <img class="section-img" src="wasomiLP_02_problem_FIX.jpg" alt="WASOMI こんなお悩み">
+      <div class="video-placeholder">
+        <div class="video-placeholder-inner">
+          <!-- ▼ YouTube埋め込み時はここにiframeを追加 ▼ -->
+          <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+          <div class="video-placeholder-text">
+            <span class="icon">▶</span>
+            <span class="label">ここに動画が入ります</span>
+            <span class="note">YouTube動画のURLを設定してください</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- セクション 03: 7point-01 -->
+    <img class="section-img" src="wasomiLP_03_7point-01.jpg" alt="WASOMI 7つのポイント 前半">
+
+    <!-- セクション 04: 02-07 -->
+    <img class="section-img" src="wasomiLP_04_02-07.jpg" alt="WASOMI 7つのポイント 後半">
+
+    <!-- セクション 05: Zoom + CTA -->
+    <div class="section-with-cta">
+      <img class="section-img" src="wasomiLP_05_zoom_FIX.jpg" alt="WASOMI Zoom説明会">
+      <div class="cta-wrapper cta-zoom">
+        <a href="#" id="cta-link-zoom">
+          <img src="CTA.png" alt="ZOOMで説明会に参加する">
+        </a>
+      </div>
+    </div>
+
+    <!-- セクション 06: User -->
+    <img class="section-img" src="wasomiLP_06_user.jpg" alt="WASOMI ユーザーの声">
+
+    <!-- セクション 07: Color + CTA -->
+    <div class="section-with-cta">
+      <img class="section-img" src="wasomiLP_07_color_FIX.jpg" alt="WASOMI カラーバリエーション">
+      <div class="cta-wrapper cta-color">
+        <a href="#" id="cta-link-color">
+          <img src="CTA.png" alt="ZOOMで説明会に参加する">
+        </a>
+      </div>
+    </div>
+
+    <!-- セクション 08: Last + CTA -->
+    <div class="section-with-cta">
+      <img class="section-img" src="wasomiLP_08_last_FIX.jpg" alt="WASOMI 最後のご案内">
+      <div class="cta-wrapper cta-last">
+        <a href="#" id="cta-link">
+          <img src="CTA.png" alt="ZOOMで説明会に参加する">
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+<div id="chromeperfectpixel-panel-container" class="chromeperfectpixel-panel-container" style="color-scheme: initial; forced-color-adjust: initial; mask: initial; math-depth: initial; position: initial; position-anchor: initial; text-size-adjust: initial; appearance: initial; color: initial; font: initial; font-palette: initial; font-synthesis: initial; position-area: initial; text-orientation: initial; text-rendering: initial; text-spacing-trim: initial; -webkit-font-smoothing: initial; -webkit-locale: initial; -webkit-text-orientation: initial; -webkit-writing-mode: initial; writing-mode: initial; zoom: initial; accent-color: initial; place-content: initial; place-items: initial; place-self: initial; alignment-baseline: initial; anchor-name: initial; anchor-scope: initial; animation-composition: initial; animation: initial; app-region: initial; aspect-ratio: initial; backdrop-filter: initial; backface-visibility: initial; background: initial; background-blend-mode: initial; baseline-shift: initial; baseline-source: initial; block-size: initial; border-block: initial; border: initial; border-radius: initial; border-collapse: initial; border-end-end-radius: initial; border-end-start-radius: initial; border-inline: initial; border-start-end-radius: initial; border-start-start-radius: initial; inset: initial; box-decoration-break: initial; box-shadow: initial; box-sizing: initial; break-after: initial; break-before: initial; break-inside: initial; buffered-rendering: initial; caption-side: initial; caret-animation: initial; caret-color: initial; caret-shape: initial; clear: initial; clip: initial; clip-path: initial; clip-rule: initial; color-interpolation: initial; color-interpolation-filters: initial; color-rendering: initial; columns: initial; column-fill: initial; gap: initial; column-rule: initial; column-span: initial; contain: initial; contain-intrinsic-block-size: initial; contain-intrinsic-size: initial; contain-intrinsic-inline-size: initial; container: initial; content: initial; content-visibility: initial; corner-shape: initial; corner-block-end-shape: initial; corner-block-start-shape: initial; counter-increment: initial; counter-reset: initial; counter-set: initial; cursor: initial; cx: initial; cy: initial; d: initial; display: initial; dominant-baseline: initial; dynamic-range-limit: initial; empty-cells: initial; field-sizing: initial; fill: initial; fill-opacity: initial; fill-rule: initial; filter: initial; flex: initial; flex-flow: initial; float: initial; flood-color: initial; flood-opacity: initial; grid: initial; grid-area: initial; height: initial; hyphenate-character: initial; hyphenate-limit-chars: initial; hyphens: initial; image-orientation: initial; image-rendering: initial; initial-letter: initial; inline-size: initial; inset-block: initial; inset-inline: initial; interactivity: initial; interest-delay: initial; interpolate-size: initial; isolation: initial; letter-spacing: initial; lighting-color: initial; line-break: initial; list-style: initial; margin-block: initial; margin: initial; margin-inline: initial; marker: initial; mask-type: initial; math-shift: initial; math-style: initial; max-block-size: initial; max-height: initial; max-inline-size: initial; max-width: initial; min-block-size: initial; min-height: initial; min-inline-size: initial; min-width: initial; mix-blend-mode: initial; object-fit: initial; object-position: initial; object-view-box: initial; offset: initial; opacity: initial; order: initial; orphans: initial; outline: initial; outline-offset: initial; overflow-anchor: initial; overflow-block: initial; overflow-clip-margin: initial; overflow-inline: initial; overflow-wrap: initial; overflow: initial; overlay: initial; overscroll-behavior-block: initial; overscroll-behavior-inline: initial; overscroll-behavior: initial; padding-block: initial; padding: initial; padding-inline: initial; page: initial; page-orientation: initial; paint-order: initial; perspective: initial; perspective-origin: initial; pointer-events: initial; position-try: initial; position-visibility: initial; print-color-adjust: initial; quotes: initial; r: initial; reading-flow: initial; reading-order: initial; resize: initial; rotate: initial; ruby-align: initial; ruby-position: initial; rx: initial; ry: initial; scale: initial; scroll-behavior: initial; scroll-initial-target: initial; scroll-margin-block: initial; scroll-margin: initial; scroll-margin-inline: initial; scroll-marker-group: initial; scroll-padding-block: initial; scroll-padding: initial; scroll-padding-inline: initial; scroll-snap-align: initial; scroll-snap-stop: initial; scroll-snap-type: initial; scroll-target-group: initial; scroll-timeline: initial; scrollbar-color: initial; scrollbar-gutter: initial; scrollbar-width: initial; shape-image-threshold: initial; shape-margin: initial; shape-outside: initial; shape-rendering: initial; size: initial; speak: initial; stop-color: initial; stop-opacity: initial; stroke: initial; stroke-dasharray: initial; stroke-dashoffset: initial; stroke-linecap: initial; stroke-linejoin: initial; stroke-miterlimit: initial; stroke-opacity: initial; stroke-width: initial; tab-size: initial; table-layout: initial; text-align: initial; text-align-last: initial; text-anchor: initial; text-autospace: initial; text-box: initial; text-combine-upright: initial; text-decoration: initial; text-decoration-skip-ink: initial; text-emphasis: initial; text-emphasis-position: initial; text-indent: initial; text-overflow: initial; text-shadow: initial; text-transform: initial; text-underline-offset: initial; text-underline-position: initial; text-wrap: initial; timeline-scope: initial; touch-action: initial; transform: initial; transform-box: initial; transform-origin: initial; transform-style: initial; transition: initial; translate: initial; user-select: initial; vector-effect: initial; vertical-align: initial; view-timeline: initial; view-transition-class: initial; view-transition-group: initial; view-transition-name: initial; visibility: initial; border-spacing: initial; -webkit-box-align: initial; -webkit-box-decoration-break: initial; -webkit-box-direction: initial; -webkit-box-flex: initial; -webkit-box-ordinal-group: initial; -webkit-box-orient: initial; -webkit-box-pack: initial; -webkit-box-reflect: initial; -webkit-line-break: initial; -webkit-line-clamp: initial; -webkit-mask-box-image: initial; -webkit-rtl-ordering: initial; -webkit-ruby-position: initial; -webkit-tap-highlight-color: initial; -webkit-text-combine: initial; -webkit-text-decorations-in-effect: initial; -webkit-text-fill-color: initial; -webkit-text-security: initial; -webkit-text-stroke: initial; -webkit-user-drag: initial; white-space-collapse: initial; widows: initial; width: initial; will-change: initial; word-break: initial; word-spacing: initial; x: initial; y: initial; z-index: 2147483647 !important;"><div class="draggable-wrapper"><div class="chromeperfectpixel-panel chromeperfectpixel-panel--collapsed attached-right attached-top chromeperfectpixel-locale-en" id="chromeperfectpixel-panel" style="transition: max-height 0.3s linear; right: 0px; top: 0px;"><div class="chromeperfectpixel-panel-wrapper"><div class="chromeperfectpixel-panel-header chromeperfectpixel-panel-header--collapsed"><button class="chromeperfectpixel-button-collapse chromeperfectpixel-button" title="クリックで折りたたみモードを切り替える">+</button><div class="chromeperfectpixel-panel-section chromeperfectpixel-panel-section--buttons"><div class="chromeperfectpixel-progressbar-area">読み込み中...</div><button class="chromeperfectpixel-button-actions chromeperfectpixel-button" id="chromeperfectpixel-button-show" title="Hotkey: Alt + S" disabled=""><svg width="27px" height="15px" viewBox="0 0 24 13" version="1.1" xmlns="http://www.w3.org/2000/svg" fill="#C0C9D1"><g id="shown" fill-rule="nonzero"><path d="M11.872745,0.0321672355 C7.50102389,0.0321672355 3.53651877,2.29940273 0.611116529,5.98199659 C0.372403706,6.28370307 0.372403706,6.70520478 0.611116529,7.00691126 C3.53651877,10.693942 7.50102389,12.9611775 11.872745,12.9611775 C16.2444661,12.9611775 20.2089712,10.693942 23.1343735,7.01134812 C23.3730863,6.70964164 23.3730863,6.28813993 23.1343735,5.98643345 C20.2089712,2.29940273 16.2444661,0.0321672355 11.872745,0.0321672355 Z M12.1863481,11.0488908 C9.2843491,11.2219283 6.88785958,8.95469283 7.07040468,6.19940273 C7.22018528,3.92773038 9.16265236,2.08643345 11.5591419,1.94445392 C14.4611409,1.77141638 16.8576304,4.03865188 16.6750853,6.79394198 C16.5206241,9.06117747 14.578157,10.9024744 12.1863481,11.0488908 Z M12.0412482,8.94581911 C10.4779132,9.03899317 9.18605558,7.81885666 9.28902974,6.33694539 C9.36860068,5.11237201 10.4170648,4.12295222 11.7089225,4.04308874 C13.2722574,3.94991468 14.5641151,5.17005119 14.4611409,6.65196246 C14.3768893,7.8809727 13.3284252,8.87039249 12.0412482,8.94581911 Z" id="Shape"></path></g></svg></button><button class="chromeperfectpixel-button-actions chromeperfectpixel-button" id="chromeperfectpixel-button-lock" title="Hotkey: Alt + C" disabled=""><svg width="16px" height="15px" viewBox="0 0 12 14" version="1.1" xmlns="http://www.w3.org/2000/svg" fill="#C0C9D1"><g id="locked" transform="translate(-129.000000, -68.000000)" fill-rule="nonzero"><path d="M140.253918,74.6307915 C140.074892,74.4517989 139.857649,74.3623698 139.601854,74.3623698 L139.295216,74.3623698 L139.295216,72.5213661 C139.295216,71.3452541 138.873459,70.3354071 138.029675,69.4916571 C137.185959,68.6478735 136.176213,68.2259818 134.999933,68.2259818 C133.823687,68.2259818 132.813739,68.6478735 131.97009,69.4916235 C131.126306,70.3354071 130.704549,71.3452206 130.704549,72.5213661 L130.704549,74.3623698 L130.397776,74.3623698 C130.142183,74.3623698 129.924806,74.4517989 129.745813,74.6307915 C129.566821,74.8096497 129.477358,75.0270265 129.477358,75.2828549 L129.477358,80.8054967 C129.477358,81.06109 129.566854,81.278534 129.745813,81.4575601 C129.924806,81.6363847 130.142183,81.7259146 130.397776,81.7259146 L139.60209,81.7259146 C139.857884,81.7259146 140.075093,81.6364855 140.254153,81.4575601 C140.432978,81.278534 140.522608,81.06109 140.522608,80.8054967 L140.522608,75.2827541 C140.522743,75.0271273 140.432978,74.809784 140.253918,74.6307915 Z M137.454414,74.3623698 L132.545451,74.3623698 L132.545451,72.5213661 C132.545451,71.8438474 132.785194,71.2653288 133.264578,70.7860116 C133.74403,70.3066273 134.322448,70.0669855 135.000034,70.0669855 C135.677687,70.0669855 136.25597,70.3065937 136.735455,70.7860116 C137.214705,71.2652952 137.454414,71.8438474 137.454414,72.5213661 L137.454414,74.3623698 Z" id="Shape"></path></g></svg></button><button class="chromeperfectpixel-button-actions chromeperfectpixel-button" id="chromeperfectpixel-button-invert" title="Hotkey: Alt + I" disabled=""><svg width="17px" height="17px" viewBox="0 0 15 14" version="1.1" xmlns="http://www.w3.org/2000/svg" fill="#C0C9D1"><g id="uninversed" transform="translate(-209.000000, -68.000000)" fill-rule="nonzero"><path d="M220.171875,74.9759818 C220.171875,72.8759818 218.521875,71.2259818 216.421875,71.2259818 L216.421875,78.7259818 C218.521875,78.7259818 220.171875,77.0759818 220.171875,74.9759818 Z M221.671875,68.2259818 L211.171875,68.2259818 C210.346875,68.2259818 209.671875,68.9009818 209.671875,69.7259818 L209.671875,80.2259818 C209.671875,81.0509818 210.346875,81.7259818 211.171875,81.7259818 L221.671875,81.7259818 C222.496875,81.7259818 223.171875,81.0509818 223.171875,80.2259818 L223.171875,69.7259818 C223.171875,68.9009818 222.496875,68.2259818 221.671875,68.2259818 Z M221.671875,80.2259818 L216.421875,80.2259818 L216.421875,78.7259818 C214.321875,78.7259818 212.671875,77.0759818 212.671875,74.9759818 C212.671875,72.8759818 214.321875,71.2259818 216.421875,71.2259818 L216.421875,69.7259818 L221.671875,69.7259818 L221.671875,80.2259818 Z" id="Shape"></path></g></svg></button></div></div><div class="chromeperfectpixel-panel-body"><div class="chromeperfectpixel-dropimage-wrapper" role="presentation" tabindex="0"><div class="chromeperfectpixel-addimage"><div class="chromeperfectpixel-addimage-icon" style="background-image: url(&quot;chrome-extension://dkaagdgjmgdmbnecmcefdhjekcoceebi/assets/images/icons/add-image.svg&quot;);"></div><button class="chromeperfectpixel-button-wide chromeperfectpixel-addimage-button chromeperfectpixel-button">最初のレイヤーを追加してください！</button><div class="chromeperfectpixel-addimage-text-wrapper"><div class="chromeperfectpixel-addimage-text">または複数の画像をドロップしてアップロード<br>または&nbsp;<div class="chromeperfectpixel-addimage-link">クリップボードから貼り付け</div></div></div></div><div class="chromeperfectpixel-panel-ads"><h2 class="chromeperfectpixel-title">Supported by:</h2><h2 class="chromeperfectpixel-title chromeperfectpixel-title-dark chromeperfectpixel-title--disable-ads">広告を消しますか</h2><div class="chromeperfectpixel-panel-ads-container"><iframe name="chromeperfectpixel-ad-window" sandbox="allow-scripts allow-popups" referrerpolicy="no-referrer" srcdoc="
+		&lt;html id=&quot;chromeperfectpixel-sponsored&quot;&gt;
+			&lt;head&gt;
+			&lt;base target=&quot;_blank&quot; /&gt;
+			&lt;script&gt;
+				window.PP_postMessage = function(type, value) {
+					parent.postMessage({ [&quot;PP_29745c64-1d51-4517-90ab-f2dce8fdc1a4_&quot; + type]: value }, &quot;*&quot;);
+				};
+				window.PP_postMessage(&quot;ad_loaded&quot;, { url: &quot;mailto:alex@welldonecode.com?subject=Advertising%20in%20PerfectPixel&quot; });
+				
+				function linkClick() {
+                    window.PP_postMessage(&quot;action&quot;, { url: &quot;mailto:alex@welldonecode.com?subject=Advertising%20in%20PerfectPixel&quot; });
+                    return false;
+                }
+			&lt;/script&gt;
+			&lt;link href=&quot;chrome-extension://dkaagdgjmgdmbnecmcefdhjekcoceebi/styles/content.css&quot; type=&quot;text/css&quot; rel=&quot;stylesheet&quot;/&gt;
+			&lt;/head&gt;
+			&lt;body&gt;
+				&lt;div id=&quot;carbonads&quot;&gt;
+				    &lt;span&gt;
+				        &lt;a class=&quot;carbon-img&quot; href=&quot;javascript:;&quot; onclick=&quot;return linkClick();&quot;&gt;&lt;img src=&quot;https://www.welldonecode.com/private/perfectpixel/perfect-pixel-carbon-grey.jpg&quot; alt=&quot;&quot; border=&quot;0&quot; height=&quot;100&quot; width=&quot;130&quot; style=&quot;max-width: 130px;&quot; /&gt;&lt;/a&gt;
+				    &lt;a class=&quot;carbon-text&quot; href=&quot;javascript:;&quot; onclick=&quot;return linkClick();&quot;&gt;Contact us for advertising in PerfectPixel&lt;/a&gt;&lt;/span&gt;
+				    &lt;a class=&quot;carbon-poweredby&quot; href=&quot;javascript:;&quot; onclick=&quot;return linkClick();&quot;&gt;welldonecode&lt;/a&gt;
+				 &lt;/div&gt;
+			&lt;/body&gt;
+		&lt;/html&gt;
+	"></iframe></div></div></div></div><span class="chromeperfectpixel-fileUploader-container"><input accept="image/*" multiple="" class="chromeperfectpixel-fileUploader" type="file"></span></div></div></div></div></body></html>
